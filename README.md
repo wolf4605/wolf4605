@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Wolf 👋
 
-<!--
-**wolf4605/wolf4605** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer based in Lahore, Pakistan. I enjoy building useful tools and web experiences.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[BondVault PK](https://github.com/wolf4605/bondvaultpk.github.io)** — A prize bond tracking and search app for Pakistan, with a FastAPI backend and Flutter client.
+- **[Mango SMP](https://github.com/wolf4605/mangosmp)** — A website and wiki for the Mango SMP Minecraft server, built with Astro.
+
+## What I work with
+
+Python · FastAPI · Flutter · Dart · Astro · TypeScript
+
+---
+
+Thanks for stopping by! Feel free to explore my repositories.
